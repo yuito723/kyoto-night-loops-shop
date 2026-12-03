@@ -95,7 +95,7 @@ const PAYMENT = {
 };
 
 const DEFAULT_FACILITATOR_URL = "https://facilitator.payai.network";
-const DEFAULT_PAY_TO = "0x09Ca92BDba3da86B0253840285dbA66dce1A78D7";
+const DEFAULT_PAY_TO = "0x9C0c91D1404d5028fCd9C7837951a662C7e47154";
 
 // ---------------------------------------------------------------------------
 // Small helpers
